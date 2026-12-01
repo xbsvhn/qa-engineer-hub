@@ -359,65 +359,6 @@
   letter-spacing: 0.5px;
 }
 
-/* ===== Home Numbers Section ===== */
-.home-numbers {
-  max-width: 680px;
-  margin: 24px auto 48px;
-  padding: 0 24px;
-  opacity: 0;
-  transform: translateY(20px);
-  animation: homeReveal 0.7s ease-out 0.4s forwards;
-}
-
-.numbers-row {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 48px;
-}
-
-.number-item {
-  text-align: center;
-}
-
-.number-value {
-  font-size: 2.5rem;
-  font-weight: 800;
-  line-height: 1;
-  background: linear-gradient(135deg, #6366f1, #a78bfa);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.number-suffix {
-  font-size: 1.5rem;
-  font-weight: 700;
-}
-
-.number-label {
-  font-size: 0.78rem;
-  font-weight: 500;
-  opacity: 0.45;
-  margin-top: 4px;
-}
-
-.oss-heart {
-  font-size: 2rem;
-  background: linear-gradient(135deg, #ef4444, #f97316);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  animation: heartBeat 2s ease-in-out infinite;
-}
-
-@keyframes heartBeat {
-  0%, 100% { transform: scale(1); }
-  15% { transform: scale(1.15); }
-  30% { transform: scale(1); }
-  45% { transform: scale(1.1); }
-}
-
 /* ===== Home Motto Section ===== */
 .home-motto {
   max-width: 640px;
@@ -511,8 +452,6 @@
 
 /* ===== Mobile home sections ===== */
 @media (max-width: 640px) {
-  .numbers-row { gap: 24px; flex-wrap: wrap; }
-  .number-value { font-size: 2rem; }
   .motto-pillars { grid-template-columns: 1fr; }
   .home-motto { margin-left: 24px; margin-right: 24px; padding: 24px 20px; }
 }
